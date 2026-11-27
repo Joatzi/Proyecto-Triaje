@@ -2,7 +2,7 @@
 
 Proyecto Integrador · Unidad 3: Introducción al aprendizaje automático y profundo.
 
-**Integrantes:** Joatzi Analy Lopez Garcia · Jose Mnauel Ortiz Mundo
+**Integrantes:** Joatzi Analy Lopez Garcia · Jose Manuel Ortiz Mundo
 
 Prototipo de apoyo hospitalario que combina razonamiento simbólico (reglas IF-THEN en JSON), aprendizaje supervisado, no supervisado, por refuerzo y aprendizaje profundo (CNN).
 
