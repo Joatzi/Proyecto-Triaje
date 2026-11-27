@@ -2,7 +2,7 @@
 
 Proyecto Integrador · Unidad 4: Aprendizaje Automático y Profundo (nov – dic 2026)
 
-**Integrantes:** Joatzi Analy Lopez Garcia · [Nombre de la pareja]
+**Integrantes:** Joatzi Analy Lopez Garcia · Jose Mnauel Ortiz Mundo
 
 Prototipo de apoyo hospitalario que combina razonamiento simbólico (reglas IF-THEN en JSON), aprendizaje supervisado, no supervisado, por refuerzo y aprendizaje profundo (CNN).
 
