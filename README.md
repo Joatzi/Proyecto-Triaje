@@ -1,6 +1,6 @@
 # Sistema Inteligente Híbrido de Triaje Clínico
 
-Proyecto Integrador · Unidad 4: Aprendizaje Automático y Profundo (nov – dic 2026)
+Proyecto Integrador · Unidad 3: Introducción al aprendizaje automático y profundo.
 
 **Integrantes:** Joatzi Analy Lopez Garcia · Jose Mnauel Ortiz Mundo
 
